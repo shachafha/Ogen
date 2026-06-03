@@ -41,6 +41,45 @@ Production data should be split by type:
 
 `data/floors/` may remain as seed data or be imported into the production database, but new uploads/edits must not depend on writing files into the deployed source tree.
 
+## Supabase Dataset Setup
+
+The app now supports two repository backends:
+
+```text
+OGEN_REPOSITORY_BACKEND=local
+OGEN_REPOSITORY_BACKEND=supabase
+```
+
+Local mode uses `data/floors/`. Supabase mode stores structured data in Postgres and files in Supabase Storage.
+
+Create a Supabase project, then:
+
+1. Create a private or public storage bucket, for example `ogen-floor-assets`.
+2. Apply [db/supabase_schema.sql](../db/supabase_schema.sql) in the Supabase SQL editor, or use the import script with `--apply-schema`.
+3. Set backend environment variables:
+
+```text
+OGEN_REPOSITORY_BACKEND=supabase
+SUPABASE_URL=https://<project-ref>.supabase.co
+SUPABASE_SERVICE_ROLE_KEY=<service-role-key>
+SUPABASE_DATABASE_URL=<pooled-or-direct-postgres-url>
+SUPABASE_STORAGE_BUCKET=ogen-floor-assets
+```
+
+The `SUPABASE_SERVICE_ROLE_KEY` belongs only on the backend. Do not expose it in Vite or browser environment variables.
+
+Import the existing local seed dataset:
+
+```bash
+.venv/bin/python scripts/import_floors_to_supabase.py --apply-schema
+```
+
+Preview the import without writing:
+
+```bash
+.venv/bin/python scripts/import_floors_to_supabase.py --dry-run
+```
+
 ## Frontend Vercel Settings
 
 Create a Vercel project with:
@@ -58,8 +97,13 @@ The checked-in `frontend/vercel.json` includes an SPA rewrite so deep links rout
 Set these on the backend host:
 
 ```text
+OGEN_REPOSITORY_BACKEND=supabase
 OGEN_PUBLIC_API_BASE_URL=https://<backend-host>
 OGEN_CORS_ORIGINS=https://<frontend-host>
+SUPABASE_URL=https://<project-ref>.supabase.co
+SUPABASE_SERVICE_ROLE_KEY=<service-role-key>
+SUPABASE_DATABASE_URL=<postgres-url>
+SUPABASE_STORAGE_BUCKET=ogen-floor-assets
 GEMINI_API_KEY=<rotated-key-if-used>
 OPENAI_API_KEY=<if-used>
 PINECONE_API_KEY=<if-used>

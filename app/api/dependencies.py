@@ -33,6 +33,32 @@ from app.services.wayfinding_service import WayfindingService
 @lru_cache
 def get_floor_repository() -> FloorRepository:
     load_env()
+    repository_backend = os.getenv("OGEN_REPOSITORY_BACKEND", "local").strip().lower()
+    if repository_backend == "supabase":
+        from app.infrastructure.storage.supabase_storage import SupabaseStorageClient
+        from app.repositories.supabase_floor_repository import SupabaseFloorRepository
+
+        database_url = os.getenv("SUPABASE_DATABASE_URL") or os.getenv("DATABASE_URL")
+        supabase_url = os.getenv("SUPABASE_URL")
+        service_role_key = os.getenv("SUPABASE_SERVICE_ROLE_KEY")
+        storage_bucket = os.getenv("SUPABASE_STORAGE_BUCKET", "ogen-floor-assets")
+        if not database_url:
+            raise RuntimeError("SUPABASE_DATABASE_URL or DATABASE_URL is required for Supabase repository.")
+        if not supabase_url:
+            raise RuntimeError("SUPABASE_URL is required for Supabase repository.")
+        if not service_role_key:
+            raise RuntimeError("SUPABASE_SERVICE_ROLE_KEY is required for Supabase repository.")
+        return SupabaseFloorRepository(
+            database_url=database_url,
+            storage=SupabaseStorageClient(
+                url=supabase_url,
+                service_role_key=service_role_key,
+                bucket=storage_bucket,
+                public_base_url=os.getenv("SUPABASE_STORAGE_PUBLIC_BASE_URL"),
+            ),
+            shared_index_name=os.getenv("OGEN_PINECONE_INDEX_NAME", "ogen-localization"),
+        )
+
     return FloorRepository(
         shared_index_name=os.getenv("OGEN_PINECONE_INDEX_NAME", "ogen-localization")
     )
