@@ -1,0 +1,45 @@
+@import './fonts.css';
+@import './tailwind.css';
+@import './theme.css';
+
+/* Mobile optimizations */
+@layer base {
+  /* Safe area insets for mobile devices */
+  .safe-area-inset-bottom {
+    padding-bottom: env(safe-area-inset-bottom);
+  }
+
+  /* Prevent text selection on interactive elements */
+  button, a {
+    -webkit-tap-highlight-color: transparent;
+    user-select: none;
+  }
+
+  /* Smooth scrolling */
+  html {
+    scroll-behavior: smooth;
+  }
+
+  /* Optimize for mobile viewport */
+  @supports (-webkit-touch-callout: none) {
+    body {
+      /* iOS Safari */
+      min-height: -webkit-fill-available;
+    }
+  }
+
+  @media (pointer: coarse) {
+    .mobile-edit-canvas {
+      touch-action: none;
+      overscroll-behavior: contain;
+      -webkit-user-select: none;
+      user-select: none;
+    }
+
+    .mobile-edit-canvas img,
+    .mobile-edit-canvas svg {
+      touch-action: none;
+      -webkit-user-drag: none;
+    }
+  }
+}

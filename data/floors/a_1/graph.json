@@ -1,0 +1,116 @@
+{
+  "frame": {
+    "north": "up",
+    "south": "down",
+    "east": "right",
+    "west": "left"
+  },
+  "nodes": {
+    "node_1": {
+      "id": "node_1",
+      "location": 1,
+      "type": "location",
+      "corridors": [],
+      "x": 9.795364451352551,
+      "y": 75.16411110206886
+    },
+    "node_2": {
+      "id": "node_2",
+      "location": 2,
+      "type": "location",
+      "corridors": [],
+      "x": 10.687287955894824,
+      "y": 21.965118744698895
+    },
+    "node_3": {
+      "id": "node_3",
+      "location": 3,
+      "type": "location",
+      "corridors": [],
+      "x": 49.63022986954771,
+      "y": 75.12712831850405
+    },
+    "node_4": {
+      "id": "node_4",
+      "location": 4,
+      "type": "location",
+      "corridors": [],
+      "x": 29.01820377108643,
+      "y": 74.16905721028645
+    },
+    "node_5": {
+      "id": "node_5",
+      "location": 5,
+      "type": "location",
+      "corridors": [],
+      "x": 50.0,
+      "y": 52.63157894736842
+    },
+    "node_6": {
+      "id": "node_6",
+      "location": 6,
+      "type": "location",
+      "corridors": [],
+      "x": 50.0,
+      "y": 20.760233918128655
+    },
+    "node_7": {
+      "id": "node_7",
+      "location": 7,
+      "type": "location",
+      "corridors": [],
+      "x": 31.141378035252064,
+      "y": 20.760233918128655
+    },
+    "node_8": {
+      "id": "node_8",
+      "location": 8,
+      "type": "location",
+      "corridors": [],
+      "x": 11.173425366695428,
+      "y": 48.24561403508772
+    },
+    "node_9": {
+      "id": "node_9",
+      "location": 9,
+      "type": "location",
+      "corridors": [],
+      "x": 69.2283988660175,
+      "y": 20.175438596491226
+    },
+    "node_10": {
+      "id": "node_10",
+      "location": 10,
+      "type": "location",
+      "corridors": [],
+      "x": 88.45679773203501,
+      "y": 20.175438596491226
+    },
+    "node_11": {
+      "id": "node_11",
+      "location": 11,
+      "type": "location",
+      "corridors": [],
+      "x": 89.38123998520892,
+      "y": 51.75438596491229
+    },
+    "node_12": {
+      "id": "node_12",
+      "location": 12,
+      "type": "location",
+      "corridors": [],
+      "x": 89.01146308393936,
+      "y": 77.48538011695906
+    },
+    "node_13": {
+      "id": "node_13",
+      "location": 13,
+      "type": "location",
+      "corridors": [],
+      "x": 71.26217182300012,
+      "y": 78.3625730994152
+    }
+  },
+  "edges": [],
+  "meters_per_pixel": 0.03162715739779841
+}

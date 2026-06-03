@@ -1,0 +1,27 @@
+# Secrets and local env
+.env
+.env.*
+!.env.example
+
+# Python
+.venv/
+.venv_*/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# JavaScript
+node_modules/
+dist/
+*.tsbuildinfo
+
+# Large local/reference artifacts
+old/
+.torch/
+.paddlex/
+data/floors/*/debug_point_suggestion/
+
+# OS/editor
+.DS_Store

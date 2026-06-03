@@ -1,0 +1,10 @@
+fastapi>=0.110
+uvicorn[standard]>=0.27
+python-multipart>=0.0.9
+pydantic>=2
+openai>=1
+pinecone>=5
+torch>=2
+sentence-transformers>=2.7
+torchvision>=0.20
+opencv-python-headless>=4.10

@@ -1,0 +1,9 @@
+{
+  "floor_id": "cepser_7",
+  "name": "Cepser 7",
+  "building_name": "Cepser",
+  "level_label": "7",
+  "index_name": "ogen-localization",
+  "meters_per_pixel": 0.021630809451086,
+  "floorplan_path": "floorplan.png"
+}

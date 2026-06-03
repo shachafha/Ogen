@@ -1,0 +1,684 @@
+{
+  "frame": {
+    "north": "up",
+    "south": "down",
+    "east": "right",
+    "west": "left"
+  },
+  "nodes": {
+    "node_1": {
+      "id": "node_1",
+      "location": 1,
+      "type": "location",
+      "corridors": [],
+      "x": 37.72155841191609,
+      "y": 12.021542315601403
+    },
+    "node_2": {
+      "id": "node_2",
+      "location": 2,
+      "type": "location",
+      "corridors": [],
+      "x": 26.764146486918133,
+      "y": 17.988397131202806
+    },
+    "node_3": {
+      "id": "node_3",
+      "location": 3,
+      "type": "location",
+      "corridors": [],
+      "x": 17.938232421875,
+      "y": 53.00133961304107
+    },
+    "node_4": {
+      "id": "node_4",
+      "location": 4,
+      "type": "location",
+      "corridors": [],
+      "x": 53.24467817942301,
+      "y": 15.013637769055082
+    },
+    "node_5": {
+      "id": "node_5",
+      "location": 5,
+      "type": "location",
+      "corridors": [],
+      "x": 17.81477928161621,
+      "y": 73.49181931381472
+    },
+    "node_6": {
+      "id": "node_6",
+      "location": 6,
+      "type": "location",
+      "corridors": [],
+      "x": 71.63583437601724,
+      "y": 14.495885822250877
+    },
+    "node_7": {
+      "id": "node_7",
+      "location": 7,
+      "type": "location",
+      "corridors": [],
+      "x": 16.64998630682627,
+      "y": 16.399315234269654
+    },
+    "node_8": {
+      "id": "node_8",
+      "location": 8,
+      "type": "location",
+      "corridors": [],
+      "x": 17.353686951754383,
+      "y": 41.228070175438596
+    },
+    "node_9": {
+      "id": "node_9",
+      "location": 9,
+      "type": "location",
+      "corridors": [],
+      "x": 33.765076754385966,
+      "y": 41.228070175438596
+    },
+    "node_10": {
+      "id": "node_10",
+      "location": 10,
+      "type": "location",
+      "corridors": [],
+      "x": 33.765076754385966,
+      "y": 60.23391812865497
+    },
+    "node_11": {
+      "id": "node_11",
+      "location": 11,
+      "type": "location",
+      "corridors": [],
+      "x": 33.765076754385966,
+      "y": 79.23976608187134
+    },
+    "node_12": {
+      "id": "node_12",
+      "location": 12,
+      "type": "location",
+      "corridors": [],
+      "x": 44.00013706140351,
+      "y": 79.82456140350878
+    },
+    "node_13": {
+      "id": "node_13",
+      "location": 13,
+      "type": "location",
+      "corridors": [],
+      "x": 44.353070175438596,
+      "y": 61.111111111111114
+    },
+    "node_14": {
+      "id": "node_14",
+      "location": 14,
+      "type": "location",
+      "corridors": [],
+      "x": 44.00013706140351,
+      "y": 42.10526315789473
+    },
+    "node_15": {
+      "id": "node_15",
+      "location": 15,
+      "type": "location",
+      "corridors": [],
+      "x": 44.17660361842105,
+      "y": 28.07017543859649
+    },
+    "node_16": {
+      "id": "node_16",
+      "location": 16,
+      "type": "location",
+      "corridors": [],
+      "x": 27.588747258771928,
+      "y": 28.362573099415204
+    },
+    "node_17": {
+      "id": "node_17",
+      "location": 17,
+      "type": "location",
+      "corridors": [],
+      "x": 57.940995065789465,
+      "y": 28.654970760233915
+    },
+    "node_18": {
+      "id": "node_18",
+      "location": 18,
+      "type": "location",
+      "corridors": [],
+      "x": 78.76404879385966,
+      "y": 28.07017543859649
+    },
+    "node_19": {
+      "id": "node_19",
+      "location": 19,
+      "type": "location",
+      "corridors": [],
+      "x": 57.940995065789465,
+      "y": 51.75438596491229
+    },
+    "node_20": {
+      "id": "node_20",
+      "location": 20,
+      "type": "location",
+      "corridors": [],
+      "x": 56.88219572368421,
+      "y": 79.53216374269006
+    },
+    "node_21": {
+      "id": "node_21",
+      "location": 21,
+      "type": "location",
+      "corridors": [],
+      "x": 79.46991502192982,
+      "y": 77.48538011695906
+    },
+    "node_22": {
+      "id": "node_22",
+      "location": 22,
+      "type": "location",
+      "corridors": [],
+      "x": 79.64638157894737,
+      "y": 44.15204678362573
+    },
+    "node_23": {
+      "id": "node_23",
+      "location": 23,
+      "type": "location",
+      "corridors": [],
+      "x": 65.32852252324423,
+      "y": 49.565458657800704
+    },
+    "node_24": {
+      "id": "node_24",
+      "location": 24,
+      "type": "location",
+      "corridors": [],
+      "x": 73.11711896929825,
+      "y": 51.16959064327485
+    },
+    "node_25": {
+      "id": "node_25",
+      "location": 25,
+      "type": "location",
+      "corridors": [],
+      "x": 72.76418585526316,
+      "y": 66.08187134502924
+    },
+    "node_26": {
+      "id": "node_26",
+      "location": 26,
+      "type": "location",
+      "corridors": [],
+      "x": 72.9406524122807,
+      "y": 78.3625730994152
+    }
+  },
+  "edges": [
+    {
+      "id": "edge_node_2_node_16",
+      "a": "node_2",
+      "b": "node_16",
+      "corridor": "",
+      "len": 10.40689643709293,
+      "dir": "S"
+    },
+    {
+      "id": "edge_node_16_node_2",
+      "a": "node_16",
+      "b": "node_2",
+      "corridor": "",
+      "len": 10.40689643709293,
+      "dir": "N"
+    },
+    {
+      "id": "edge_node_11_node_12",
+      "a": "node_11",
+      "b": "node_12",
+      "corridor": "",
+      "len": 10.251753267441384,
+      "dir": "E"
+    },
+    {
+      "id": "edge_node_12_node_11",
+      "a": "node_12",
+      "b": "node_11",
+      "corridor": "",
+      "len": 10.251753267441384,
+      "dir": "W"
+    },
+    {
+      "id": "edge_node_3_node_8",
+      "a": "node_3",
+      "b": "node_8",
+      "corridor": "",
+      "len": 11.78777191232605,
+      "dir": "N"
+    },
+    {
+      "id": "edge_node_8_node_3",
+      "a": "node_8",
+      "b": "node_3",
+      "corridor": "",
+      "len": 11.78777191232605,
+      "dir": "S"
+    },
+    {
+      "id": "edge_node_13_node_14",
+      "a": "node_13",
+      "b": "node_14",
+      "corridor": "",
+      "len": 19.00912460382544,
+      "dir": "N"
+    },
+    {
+      "id": "edge_node_14_node_13",
+      "a": "node_14",
+      "b": "node_13",
+      "corridor": "",
+      "len": 19.00912460382544,
+      "dir": "S"
+    },
+    {
+      "id": "edge_node_9_node_14",
+      "a": "node_9",
+      "b": "node_14",
+      "corridor": "",
+      "len": 10.272581321983111,
+      "dir": "E"
+    },
+    {
+      "id": "edge_node_14_node_9",
+      "a": "node_14",
+      "b": "node_9",
+      "corridor": "",
+      "len": 10.272581321983111,
+      "dir": "W"
+    },
+    {
+      "id": "edge_node_12_node_20",
+      "a": "node_12",
+      "b": "node_20",
+      "corridor": "",
+      "len": 12.8853766638967,
+      "dir": "E"
+    },
+    {
+      "id": "edge_node_20_node_12",
+      "a": "node_20",
+      "b": "node_12",
+      "corridor": "",
+      "len": 12.8853766638967,
+      "dir": "W"
+    },
+    {
+      "id": "edge_node_2_node_7",
+      "a": "node_2",
+      "b": "node_7",
+      "corridor": "",
+      "len": 10.238233120207633,
+      "dir": "W"
+    },
+    {
+      "id": "edge_node_7_node_2",
+      "a": "node_7",
+      "b": "node_2",
+      "corridor": "",
+      "len": 10.238233120207633,
+      "dir": "E"
+    },
+    {
+      "id": "edge_node_7_node_8",
+      "a": "node_7",
+      "b": "node_8",
+      "corridor": "",
+      "len": 24.83872513890947,
+      "dir": "S"
+    },
+    {
+      "id": "edge_node_8_node_7",
+      "a": "node_8",
+      "b": "node_7",
+      "corridor": "",
+      "len": 24.83872513890947,
+      "dir": "N"
+    },
+    {
+      "id": "edge_node_12_node_13",
+      "a": "node_12",
+      "b": "node_13",
+      "corridor": "",
+      "len": 18.71677813163956,
+      "dir": "N"
+    },
+    {
+      "id": "edge_node_13_node_12",
+      "a": "node_13",
+      "b": "node_12",
+      "corridor": "",
+      "len": 18.71677813163956,
+      "dir": "S"
+    },
+    {
+      "id": "edge_node_14_node_15",
+      "a": "node_14",
+      "b": "node_15",
+      "corridor": "",
+      "len": 14.036197053836982,
+      "dir": "N"
+    },
+    {
+      "id": "edge_node_15_node_14",
+      "a": "node_15",
+      "b": "node_14",
+      "corridor": "",
+      "len": 14.036197053836982,
+      "dir": "S"
+    },
+    {
+      "id": "edge_node_19_node_23",
+      "a": "node_19",
+      "b": "node_23",
+      "corridor": "",
+      "len": 11.308989846237093,
+      "dir": "E"
+    },
+    {
+      "id": "edge_node_23_node_19",
+      "a": "node_23",
+      "b": "node_19",
+      "corridor": "",
+      "len": 11.308989846237093,
+      "dir": "W"
+    },
+    {
+      "id": "edge_node_15_node_17",
+      "a": "node_15",
+      "b": "node_17",
+      "corridor": "",
+      "len": 13.7768086828771,
+      "dir": "E"
+    },
+    {
+      "id": "edge_node_17_node_15",
+      "a": "node_17",
+      "b": "node_15",
+      "corridor": "",
+      "len": 13.7768086828771,
+      "dir": "W"
+    },
+    {
+      "id": "edge_node_17_node_19",
+      "a": "node_17",
+      "b": "node_19",
+      "corridor": "",
+      "len": 23.099415204678373,
+      "dir": "S"
+    },
+    {
+      "id": "edge_node_19_node_17",
+      "a": "node_19",
+      "b": "node_17",
+      "corridor": "",
+      "len": 23.099415204678373,
+      "dir": "N"
+    },
+    {
+      "id": "edge_node_9_node_10",
+      "a": "node_9",
+      "b": "node_10",
+      "corridor": "",
+      "len": 19.005847953216374,
+      "dir": "S"
+    },
+    {
+      "id": "edge_node_10_node_9",
+      "a": "node_10",
+      "b": "node_9",
+      "corridor": "",
+      "len": 19.005847953216374,
+      "dir": "N"
+    },
+    {
+      "id": "edge_node_19_node_20",
+      "a": "node_19",
+      "b": "node_20",
+      "corridor": "",
+      "len": 27.79794946247739,
+      "dir": "S"
+    },
+    {
+      "id": "edge_node_20_node_19",
+      "a": "node_20",
+      "b": "node_19",
+      "corridor": "",
+      "len": 27.79794946247739,
+      "dir": "N"
+    },
+    {
+      "id": "edge_node_8_node_9",
+      "a": "node_8",
+      "b": "node_9",
+      "corridor": "",
+      "len": 16.411389802631582,
+      "dir": "E"
+    },
+    {
+      "id": "edge_node_9_node_8",
+      "a": "node_9",
+      "b": "node_8",
+      "corridor": "",
+      "len": 16.411389802631582,
+      "dir": "W"
+    },
+    {
+      "id": "edge_node_15_node_16",
+      "a": "node_15",
+      "b": "node_16",
+      "corridor": "",
+      "len": 16.590433237272737,
+      "dir": "W"
+    },
+    {
+      "id": "edge_node_16_node_15",
+      "a": "node_16",
+      "b": "node_15",
+      "corridor": "",
+      "len": 16.590433237272737,
+      "dir": "E"
+    },
+    {
+      "id": "edge_node_4_node_6",
+      "a": "node_4",
+      "b": "node_6",
+      "corridor": "",
+      "len": 19.09590118081682,
+      "dir": "E"
+    },
+    {
+      "id": "edge_node_6_node_4",
+      "a": "node_6",
+      "b": "node_4",
+      "corridor": "",
+      "len": 19.09590118081682,
+      "dir": "W"
+    },
+    {
+      "id": "edge_node_21_node_22",
+      "a": "node_21",
+      "b": "node_22",
+      "corridor": "",
+      "len": 33.333800436746735,
+      "dir": "N"
+    },
+    {
+      "id": "edge_node_22_node_21",
+      "a": "node_22",
+      "b": "node_21",
+      "corridor": "",
+      "len": 33.333800436746735,
+      "dir": "S"
+    },
+    {
+      "id": "edge_node_17_node_18",
+      "a": "node_17",
+      "b": "node_18",
+      "corridor": "",
+      "len": 20.831263815004288,
+      "dir": "E"
+    },
+    {
+      "id": "edge_node_18_node_17",
+      "a": "node_18",
+      "b": "node_17",
+      "corridor": "",
+      "len": 20.831263815004288,
+      "dir": "W"
+    },
+    {
+      "id": "edge_node_5_node_8",
+      "a": "node_5",
+      "b": "node_8",
+      "corridor": "",
+      "len": 32.26704378465315,
+      "dir": "N"
+    },
+    {
+      "id": "edge_node_2_node_4",
+      "a": "node_2",
+      "b": "node_4",
+      "corridor": "",
+      "len": 27.990072302994335,
+      "dir": "E"
+    },
+    {
+      "id": "edge_node_4_node_2",
+      "a": "node_4",
+      "b": "node_2",
+      "corridor": "",
+      "len": 27.990072302994335,
+      "dir": "W"
+    },
+    {
+      "id": "edge_node_20_node_21",
+      "a": "node_20",
+      "b": "node_21",
+      "corridor": "",
+      "len": 22.68026424684901,
+      "dir": "E"
+    },
+    {
+      "id": "edge_node_21_node_20",
+      "a": "node_21",
+      "b": "node_20",
+      "corridor": "",
+      "len": 22.68026424684901,
+      "dir": "W"
+    },
+    {
+      "id": "edge_node_5_node_11",
+      "a": "node_5",
+      "b": "node_11",
+      "corridor": "",
+      "len": 16.95437647093687,
+      "dir": "E"
+    },
+    {
+      "id": "edge_node_11_node_5",
+      "a": "node_11",
+      "b": "node_5",
+      "corridor": "",
+      "len": 16.95437647093687,
+      "dir": "W"
+    },
+    {
+      "id": "edge_node_18_node_22",
+      "a": "node_18",
+      "b": "node_22",
+      "corridor": "",
+      "len": 16.106057776554547,
+      "dir": "S"
+    },
+    {
+      "id": "edge_node_22_node_18",
+      "a": "node_22",
+      "b": "node_18",
+      "corridor": "",
+      "len": 16.106057776554547,
+      "dir": "N"
+    },
+    {
+      "id": "edge_node_23_node_24",
+      "a": "node_23",
+      "b": "node_24",
+      "corridor": "",
+      "len": 4.054616876317547,
+      "dir": "E"
+    },
+    {
+      "id": "edge_node_24_node_23",
+      "a": "node_24",
+      "b": "node_23",
+      "corridor": "",
+      "len": 4.054616876317547,
+      "dir": "W"
+    },
+    {
+      "id": "edge_node_24_node_25",
+      "a": "node_24",
+      "b": "node_25",
+      "corridor": "",
+      "len": 14.91645660037594,
+      "dir": "S"
+    },
+    {
+      "id": "edge_node_25_node_24",
+      "a": "node_25",
+      "b": "node_24",
+      "corridor": "",
+      "len": 14.91645660037594,
+      "dir": "N"
+    },
+    {
+      "id": "edge_node_25_node_26",
+      "a": "node_25",
+      "b": "node_26",
+      "corridor": "",
+      "len": 12.281969549951018,
+      "dir": "S"
+    },
+    {
+      "id": "edge_node_26_node_25",
+      "a": "node_26",
+      "b": "node_25",
+      "corridor": "",
+      "len": 12.281969549951018,
+      "dir": "N"
+    },
+    {
+      "id": "edge_node_10_node_11",
+      "a": "node_10",
+      "b": "node_11",
+      "corridor": "",
+      "len": 19.005847953216367,
+      "dir": "S"
+    },
+    {
+      "id": "edge_node_10_node_11",
+      "a": "node_10",
+      "b": "node_11",
+      "corridor": "",
+      "len": 19.005847953216367,
+      "dir": "S"
+    },
+    {
+      "id": "edge_node_11_node_10",
+      "a": "node_11",
+      "b": "node_10",
+      "corridor": "",
+      "len": 19.005847953216367,
+      "dir": "N"
+    }
+  ]
+}

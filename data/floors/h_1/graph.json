@@ -1,0 +1,341 @@
+{
+  "frame": {
+    "north": "up",
+    "south": "down",
+    "east": "right",
+    "west": "left"
+  },
+  "nodes": {
+    "node_1": {
+      "id": "node_1",
+      "location": 1,
+      "type": "location",
+      "corridors": [],
+      "x": 89.75896544981337,
+      "y": 20.931451585557724
+    },
+    "node_2": {
+      "id": "node_2",
+      "location": 2,
+      "type": "location",
+      "corridors": [],
+      "x": 49.89456426901896,
+      "y": 77.38538953993056
+    },
+    "node_3": {
+      "id": "node_3",
+      "location": 3,
+      "type": "location",
+      "corridors": [],
+      "x": 9.1494140625,
+      "y": 21.25
+    },
+    "node_4": {
+      "id": "node_4",
+      "location": 4,
+      "type": "location",
+      "corridors": [],
+      "x": 49.1494140625,
+      "y": 18.125
+    },
+    "node_5": {
+      "id": "node_5",
+      "location": 5,
+      "type": "location",
+      "corridors": [],
+      "x": 10.614121835443038,
+      "y": 52.38212025316456
+    },
+    "node_6": {
+      "id": "node_6",
+      "location": 6,
+      "type": "location",
+      "corridors": [],
+      "x": 49.94951377707845,
+      "y": 49.577003761574076
+    },
+    "node_7": {
+      "id": "node_7",
+      "location": 7,
+      "type": "location",
+      "corridors": [],
+      "x": 70.39063071757904,
+      "y": 77.81989768699363
+    },
+    "node_8": {
+      "id": "node_8",
+      "location": 8,
+      "type": "location",
+      "corridors": [],
+      "x": 11.704841988985656,
+      "y": 77.99369529441552
+    },
+    "node_9": {
+      "id": "node_9",
+      "location": 9,
+      "type": "location",
+      "corridors": [],
+      "x": 90.50205060972263,
+      "y": 79.99242711950232
+    },
+    "node_10": {
+      "id": "node_10",
+      "location": 10,
+      "type": "location",
+      "corridors": [],
+      "x": 89.75896544981337,
+      "y": 49.23077053493924
+    },
+    "node_11": {
+      "id": "node_11",
+      "location": 11,
+      "type": "location",
+      "corridors": [],
+      "x": 27.695070217588185,
+      "y": 20.204391479492188
+    },
+    "node_12": {
+      "id": "node_12",
+      "location": 12,
+      "type": "location",
+      "corridors": [],
+      "x": 30.88212739109155,
+      "y": 81.38284188729745
+    },
+    "node_13": {
+      "id": "node_13",
+      "location": 13,
+      "type": "location",
+      "corridors": [],
+      "x": 72.92361114287544,
+      "y": 19.759285538284868
+    }
+  },
+  "edges": [
+    {
+      "id": "edge_node_1_node_13",
+      "a": "node_1",
+      "b": "node_13",
+      "corridor": "",
+      "len": 0.4221376874178997,
+      "dir": "W"
+    },
+    {
+      "id": "edge_node_13_node_1",
+      "a": "node_13",
+      "b": "node_1",
+      "corridor": "",
+      "len": 0.4221376874178997,
+      "dir": "E"
+    },
+    {
+      "id": "edge_node_8_node_12",
+      "a": "node_8",
+      "b": "node_12",
+      "corridor": "",
+      "len": 0.48713257489255085,
+      "dir": "E"
+    },
+    {
+      "id": "edge_node_12_node_8",
+      "a": "node_12",
+      "b": "node_8",
+      "corridor": "",
+      "len": 0.48713257489255085,
+      "dir": "W"
+    },
+    {
+      "id": "edge_node_7_node_9",
+      "a": "node_7",
+      "b": "node_9",
+      "corridor": "",
+      "len": 0.5059921444359089,
+      "dir": "E"
+    },
+    {
+      "id": "edge_node_9_node_7",
+      "a": "node_9",
+      "b": "node_7",
+      "corridor": "",
+      "len": 0.5059921444359089,
+      "dir": "W"
+    },
+    {
+      "id": "edge_node_2_node_6",
+      "a": "node_2",
+      "b": "node_6",
+      "corridor": "",
+      "len": 0.6955980835861627,
+      "dir": "N"
+    },
+    {
+      "id": "edge_node_6_node_2",
+      "a": "node_6",
+      "b": "node_2",
+      "corridor": "",
+      "len": 0.6955980835861627,
+      "dir": "S"
+    },
+    {
+      "id": "edge_node_1_node_10",
+      "a": "node_1",
+      "b": "node_10",
+      "corridor": "",
+      "len": 0.7078768884358806,
+      "dir": "S"
+    },
+    {
+      "id": "edge_node_10_node_1",
+      "a": "node_10",
+      "b": "node_1",
+      "corridor": "",
+      "len": 0.7078768884358806,
+      "dir": "N"
+    },
+    {
+      "id": "edge_node_4_node_13",
+      "a": "node_4",
+      "b": "node_13",
+      "corridor": "",
+      "len": 0.5960892802233427,
+      "dir": "E"
+    },
+    {
+      "id": "edge_node_13_node_4",
+      "a": "node_13",
+      "b": "node_4",
+      "corridor": "",
+      "len": 0.5960892802233427,
+      "dir": "W"
+    },
+    {
+      "id": "edge_node_3_node_11",
+      "a": "node_3",
+      "b": "node_11",
+      "corridor": "",
+      "len": 0.4646362726864074,
+      "dir": "E"
+    },
+    {
+      "id": "edge_node_11_node_3",
+      "a": "node_11",
+      "b": "node_3",
+      "corridor": "",
+      "len": 0.4646362726864074,
+      "dir": "W"
+    },
+    {
+      "id": "edge_node_5_node_8",
+      "a": "node_5",
+      "b": "node_8",
+      "corridor": "",
+      "len": 0.6412265698154334,
+      "dir": "S"
+    },
+    {
+      "id": "edge_node_8_node_5",
+      "a": "node_8",
+      "b": "node_5",
+      "corridor": "",
+      "len": 0.6412265698154334,
+      "dir": "N"
+    },
+    {
+      "id": "edge_node_9_node_10",
+      "a": "node_9",
+      "b": "node_10",
+      "corridor": "",
+      "len": 0.7696940727671413,
+      "dir": "N"
+    },
+    {
+      "id": "edge_node_10_node_9",
+      "a": "node_10",
+      "b": "node_9",
+      "corridor": "",
+      "len": 0.7696940727671413,
+      "dir": "S"
+    },
+    {
+      "id": "edge_node_4_node_6",
+      "a": "node_4",
+      "b": "node_6",
+      "corridor": "",
+      "len": 0.786992412507655,
+      "dir": "S"
+    },
+    {
+      "id": "edge_node_6_node_4",
+      "a": "node_6",
+      "b": "node_4",
+      "corridor": "",
+      "len": 0.786992412507655,
+      "dir": "N"
+    },
+    {
+      "id": "edge_node_3_node_5",
+      "a": "node_3",
+      "b": "node_5",
+      "corridor": "",
+      "len": 0.7795977524975112,
+      "dir": "S"
+    },
+    {
+      "id": "edge_node_5_node_3",
+      "a": "node_5",
+      "b": "node_3",
+      "corridor": "",
+      "len": 0.7795977524975112,
+      "dir": "N"
+    },
+    {
+      "id": "edge_node_4_node_11",
+      "a": "node_4",
+      "b": "node_11",
+      "corridor": "",
+      "len": 0.5391719693181332,
+      "dir": "W"
+    },
+    {
+      "id": "edge_node_11_node_4",
+      "a": "node_11",
+      "b": "node_4",
+      "corridor": "",
+      "len": 0.5391719693181332,
+      "dir": "E"
+    },
+    {
+      "id": "edge_node_2_node_7",
+      "a": "node_2",
+      "b": "node_7",
+      "corridor": "",
+      "len": 0.5128021514842074,
+      "dir": "E"
+    },
+    {
+      "id": "edge_node_7_node_2",
+      "a": "node_7",
+      "b": "node_2",
+      "corridor": "",
+      "len": 0.5128021514842074,
+      "dir": "W"
+    },
+    {
+      "id": "edge_node_2_node_12",
+      "a": "node_2",
+      "b": "node_12",
+      "corridor": "",
+      "len": 0.4859737754504984,
+      "dir": "W"
+    },
+    {
+      "id": "edge_node_12_node_2",
+      "a": "node_12",
+      "b": "node_2",
+      "corridor": "",
+      "len": 0.4859737754504984,
+      "dir": "E"
+    }
+  ],
+  "meters_per_pixel": 0.02501391958237749
+}

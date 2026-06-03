@@ -1,0 +1,9 @@
+{
+  "floor_id": "a_5",
+  "name": "a 5",
+  "building_name": "a",
+  "level_label": "5",
+  "index_name": "ogen-localization",
+  "meters_per_pixel": 0.025,
+  "floorplan_path": "floorplan.png"
+}
